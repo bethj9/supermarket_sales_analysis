@@ -1,7 +1,4 @@
-### Supermarket Sales Analysis
-Data Analysis and Visualisation Project
-
-# Supermarket Sales Analysis
+# Supermarket Sales Analysis Project
 
 EDA of supermarket sales data, including sales distributions, branch and gender comparisons, monthly trends, and outlier detection.
 
